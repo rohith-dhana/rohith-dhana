@@ -8,6 +8,7 @@ I'm currently focused on building a strong foundation in AI, ML and programming.
 🛠 Tech Stack
 1. Python
 2. C
+3. Java
 
 🌱 Currently
 1. Improving my coding skills.
