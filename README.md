@@ -38,6 +38,17 @@ Currently focusing on AI-powered applications, software development and full-sta
 
 ## Featured Projects
 
+### GizMatch
+
+An electronics discovery and comparison platform
+designed for Indian consumers.
+
+Features include personalised recommendations,
+advanced product search, filtering, comparison
+and wishlist functionality.
+
+[View Repository](https://github.com/rohith-dhana/GizMatch)
+
 ### FairShift
 A multilingual decent-work platform aligned with UN SDG 8, featuring shift management, fatigue monitoring and AI-assisted safety reporting.
 
