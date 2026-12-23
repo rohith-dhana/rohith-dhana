@@ -15,7 +15,7 @@ Currently focusing on AI-powered applications, software development and full-sta
 - 🛠️ Currently developing MAX, a personal desktop AI assistant.
 - 🌱 Always learning through practical projects.
 
-## 💼 Internship Experience
+## Internship Experience
 
 ### 1. Artificial Intelligence Intern
 **Corizo Edutech Private Limited (IBM Collaboration)**  
