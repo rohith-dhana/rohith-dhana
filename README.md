@@ -15,6 +15,27 @@ Currently focusing on AI-powered applications, software development and full-sta
 - 🛠️ Currently developing MAX, a personal desktop AI assistant.
 - 🌱 Always learning through practical projects.
 
+## 💼 Internship Experience
+
+### 1. Artificial Intelligence Intern
+**Corizo Edutech Private Limited (IBM Collaboration)**  
+*Currently Ongoing | December 2026 – Present*
+
+- Participating in an Artificial Intelligence internship program.
+- Developing knowledge of AI concepts through structured learning.
+- Gaining practical exposure through assigned activities and projects.
+- Exploring real-world applications of Artificial Intelligence.
+
+### 2. Digital Marketing Intern
+**Sanyukt Organisation**  
+*September 2026 – October 2026 | 1 Month*
+
+- Contributed to digital marketing strategies and campaign execution.
+- Worked on social media content creation and management.
+- Gained exposure to creative design, content planning and audience engagement.
+- Supported digital promotions and fundraising campaigns.
+- Successfully completed the internship with Good performance remarks.
+
 ## Featured Projects
 
 ### FairShift
