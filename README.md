@@ -1,4 +1,4 @@
-# Hi, I'm Rohith! 👋
+# Hi, I'm Rohith! 
 
 ### B.Tech CSE with Specialization in Artificial Intelligence & Machine Learning Student | Aspiring Software Developer
 
@@ -57,7 +57,7 @@ A personal Windows desktop assistant currently in development, featuring wake-wo
 
 Tech: Python, Speech Recognition, openWakeWord, PySide6.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages:** Python, Java, C
 
@@ -69,13 +69,13 @@ Tech: Python, Speech Recognition, openWakeWord, PySide6.
 
 **Tools:** Git, GitHub, VS Code
 
-## 🎯 Current Focus
+## Current Focus
 
 - Strengthening programming fundamentals.
 - Building practical AI-powered applications.
 - Improving software engineering skills.
 - Exploring open-source development.
 
-## 🤝 Connect With Me
+## Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/rohithdhana/)
