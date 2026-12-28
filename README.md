@@ -64,9 +64,21 @@ Tech: React, TypeScript, FastAPI, SQLite, MongoDB.
 [Repository](https://github.com/rohith-dhana/hackathon-clarityHire)
 
 ### MAX AI Assistant
-A personal Windows desktop assistant currently in development, featuring wake-word detection, voice commands and desktop automation.
 
-Tech: Python, Speech Recognition, openWakeWord, PySide6.
+A personal AI-powered Windows desktop assistant designed to make everyday computer interactions easier through voice commands and intelligent automation.
+
+**Features:**
+- Wake-word detection using openWakeWord.
+- Voice-based desktop interaction.
+- Desktop application launching and automation.
+- AI-powered conversations.
+- Personal memory and activity tracking.
+- PySide6 graphical user interface.
+- Gmail assistance.
+
+**Tech:** Python, PySide6, Speech Recognition, openWakeWord, SQLite.
+
+**Status:** Actively developing.
 
 ## Tech Stack
 
