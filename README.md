@@ -64,10 +64,10 @@ Tech: React, TypeScript, FastAPI, SQLite, MongoDB.
 [Repository](https://github.com/rohith-dhana/hackathon-clarityHire)
 
 ### MAX AI Assistant
-
 A personal AI-powered Windows desktop assistant designed to make everyday computer interactions easier through voice commands and intelligent automation.
 
-**Features:**
+**[View Repository](https://github.com/rohith-dhana/MAX-AI-Assistant)**
+
 - Wake-word detection using openWakeWord.
 - Voice-based desktop interaction.
 - Desktop application launching and automation.
