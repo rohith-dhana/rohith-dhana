@@ -100,13 +100,13 @@ A personal AI-powered Windows desktop assistant designed to make everyday comput
 - Exploring open-source development.
 
 
-## HackerRank Achievements
+## Microsoft Learn Achievements
 
-### Java – 3 Star Silver Badge 🥈
+### 🤖 Introduction to Machine Learning Concepts
 
-[![HackerRank Java](https://img.shields.io/badge/Java-3★_Silver-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/rohith_rd2007)
+[![Microsoft Learn](https://img.shields.io/badge/Microsoft-Learn_Completion-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/api/achievements/share/en-us/RohithDhanasekaran-4060/4CSN2F7K?sharingId=8D428FF3F42A594A)
 
-[View HackerRank Profile](https://www.hackerrank.com/profile/rohith_rd2007)
+[🔗 View Verified Microsoft Achievement](https://learn.microsoft.com/api/achievements/share/en-us/RohithDhanasekaran-4060/4CSN2F7K?sharingId=8D428FF3F42A594A)
 
 
 ## Cisco Digital Badges
@@ -120,6 +120,15 @@ A personal AI-powered Windows desktop assistant designed to make everyday comput
 [![View Cisco Badge](https://img.shields.io/badge/Cisco-Introduction_to_Cybersecurity-blue?logo=cisco&logoColor=white)](https://www.credly.com/badges/450a29f1-6d21-489a-bd75-0855c6938ad7/public_url)
 
 [🔗 Verify My Credential on Credly](https://www.credly.com/badges/450a29f1-6d21-489a-bd75-0855c6938ad7/public_url)
+
+
+## HackerRank Achievements
+
+### Java – 3 Star Silver Badge 🥈
+
+[![HackerRank Java](https://img.shields.io/badge/Java-3★_Silver-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/rohith_rd2007)
+
+[View HackerRank Profile](https://www.hackerrank.com/profile/rohith_rd2007)
 
 
 ## Connect With Me
