@@ -101,7 +101,7 @@ A personal AI-powered Windows desktop assistant designed to make everyday comput
 
 
 
-## 🏆 Cisco Digital Badges
+## Cisco Digital Badges
 
 ### 🛡️ Introduction to Cybersecurity
 
