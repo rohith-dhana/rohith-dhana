@@ -100,6 +100,14 @@ A personal AI-powered Windows desktop assistant designed to make everyday comput
 - Exploring open-source development.
 
 
+## ☕ HackerRank Achievements
+
+### Java – 3 Star Silver Badge 🥈
+
+[![HackerRank Java](https://img.shields.io/badge/Java-3★_Silver-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/rohith_rd2007)
+
+[View HackerRank Profile](https://www.hackerrank.com/profile/rohith_rd2007)
+
 
 ## Cisco Digital Badges
 
