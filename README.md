@@ -100,7 +100,7 @@ A personal AI-powered Windows desktop assistant designed to make everyday comput
 - Exploring open-source development.
 
 
-## ☕ HackerRank Achievements
+## HackerRank Achievements
 
 ### Java – 3 Star Silver Badge 🥈
 
