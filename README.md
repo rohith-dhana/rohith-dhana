@@ -19,7 +19,7 @@ Currently focusing on AI-powered applications, software development and full-sta
 
 Explore my personal developer portfolio, where I showcase my projects, technical skills, certifications, experience, and development journey.
 
-🔗 **Live Portfolio:** [Rohith's Developer Portfolio](https://rohith-dhana.github.io/Rohith-Portfolio/)
+**Live Portfolio:** [Click here](https://rohith-dhana.github.io/Rohith-Portfolio/)
 
 ## Internship Experience
 
