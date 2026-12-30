@@ -38,6 +38,24 @@ Currently focusing on AI-powered applications, software development and full-sta
 
 ## Featured Projects
 
+### MAX AI Assistant
+A personal AI-powered Windows desktop assistant designed to make everyday computer interactions easier through voice commands and intelligent automation.
+
+**[View Repository](https://github.com/rohith-dhana/MAX-AI-Assistant)**
+
+- Wake-word detection using openWakeWord.
+- Voice-based desktop interaction.
+- Desktop application launching and automation.
+- AI-powered conversations.
+- Personal memory and activity tracking.
+- PySide6 graphical user interface.
+- Gmail assistance.
+
+**Tech:** Python, PySide6, Speech Recognition, openWakeWord, SQLite.
+
+**Status:** Actively developing.
+
+
 ### GizMatch
 
 An electronics discovery and comparison platform
@@ -63,23 +81,6 @@ Tech: React, TypeScript, FastAPI, SQLite, MongoDB.
 
 [Repository](https://github.com/rohith-dhana/hackathon-clarityHire)
 
-### MAX AI Assistant
-A personal AI-powered Windows desktop assistant designed to make everyday computer interactions easier through voice commands and intelligent automation.
-
-**[View Repository](https://github.com/rohith-dhana/MAX-AI-Assistant)**
-
-- Wake-word detection using openWakeWord.
-- Voice-based desktop interaction.
-- Desktop application launching and automation.
-- AI-powered conversations.
-- Personal memory and activity tracking.
-- PySide6 graphical user interface.
-- Gmail assistance.
-
-**Tech:** Python, PySide6, Speech Recognition, openWakeWord, SQLite.
-
-**Status:** Actively developing.
-
 ## Tech Stack
 
 **Languages:** Python, Java, C
@@ -88,7 +89,7 @@ A personal AI-powered Windows desktop assistant designed to make everyday comput
 
 **Backend:** FastAPI, Express
 
-**Database:** SQLite, MongoDB
+**Database:** SQLite
 
 **Tools:** Git, GitHub, VS Code
 
@@ -102,7 +103,7 @@ A personal AI-powered Windows desktop assistant designed to make everyday comput
 
 ## Microsoft Learn Achievements
 
-### 🤖 Introduction to Machine Learning Concepts
+### Introduction to Machine Learning Concepts
 
 [![Microsoft Learn](https://img.shields.io/badge/Microsoft-Learn_Completion-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/api/achievements/share/en-us/RohithDhanasekaran-4060/4CSN2F7K?sharingId=8D428FF3F42A594A)
 
@@ -111,7 +112,7 @@ A personal AI-powered Windows desktop assistant designed to make everyday comput
 
 ## Cisco Digital Badges
 
-### 🛡️ Introduction to Cybersecurity
+### Introduction to Cybersecurity
 
 [![View Cisco Badge](https://img.shields.io/badge/Cisco-Introduction_to_Cybersecurity-blue?logo=cisco&logoColor=white)](https://www.credly.com/badges/450a29f1-6d21-489a-bd75-0855c6938ad7/public_url)
 
@@ -120,7 +121,7 @@ A personal AI-powered Windows desktop assistant designed to make everyday comput
 
 ## HackerRank Achievements
 
-### Java – 3 Star Silver Badge 🥈
+### Java – 3 Star Silver Badge
 
 [![HackerRank Java](https://img.shields.io/badge/Java-3★_Silver-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/rohith_rd2007)
 
@@ -130,3 +131,4 @@ A personal AI-powered Windows desktop assistant designed to make everyday comput
 ## Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/rohithdhana/)
+[Mail](rohith.rd2007@gmail.com)
