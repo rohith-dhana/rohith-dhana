@@ -15,7 +15,7 @@ Currently focusing on AI-powered applications, software development and full-sta
 - 🛠️ Currently working on GizMatch
 - 🌱 Always learning through practical projects.
 
-## 🌐 My Portfolio
+## My Portfolio
 
 Explore my personal developer portfolio, where I showcase my projects, technical skills, certifications, experience, and development journey.
 
