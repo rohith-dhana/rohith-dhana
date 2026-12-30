@@ -15,6 +15,12 @@ Currently focusing on AI-powered applications, software development and full-sta
 - 🛠️ Currently working on GizMatch
 - 🌱 Always learning through practical projects.
 
+## 🌐 My Portfolio
+
+Explore my personal developer portfolio, where I showcase my projects, technical skills, certifications, experience, and development journey.
+
+🔗 **Live Portfolio:** [Rohith's Developer Portfolio](https://rohith-dhana.github.io/Rohith-Portfolio/)
+
 ## Internship Experience
 
 ### 1. Artificial Intelligence Intern
