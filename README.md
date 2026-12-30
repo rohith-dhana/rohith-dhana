@@ -131,4 +131,3 @@ Tech: React, TypeScript, FastAPI, SQLite, MongoDB.
 ## Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/rohithdhana/)
-[Mail](rohith.rd2007@gmail.com)
