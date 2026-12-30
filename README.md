@@ -113,10 +113,6 @@ A personal AI-powered Windows desktop assistant designed to make everyday comput
 
 ### 🛡️ Introduction to Cybersecurity
 
-**Issued by:** Cisco Networking Academy
-
-**Platform:** Credly
-
 [![View Cisco Badge](https://img.shields.io/badge/Cisco-Introduction_to_Cybersecurity-blue?logo=cisco&logoColor=white)](https://www.credly.com/badges/450a29f1-6d21-489a-bd75-0855c6938ad7/public_url)
 
 [🔗 Verify My Credential on Credly](https://www.credly.com/badges/450a29f1-6d21-489a-bd75-0855c6938ad7/public_url)
