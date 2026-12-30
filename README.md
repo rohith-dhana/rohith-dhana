@@ -131,7 +131,7 @@ Tech: React, TypeScript, FastAPI, SQLite, MongoDB.
 
 [![HackerRank Java](https://img.shields.io/badge/Java-3★_Silver-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/rohith_rd2007)
 
-[View HackerRank Profile](https://www.hackerrank.com/profile/rohith_rd2007)
+[🔗 View HackerRank Profile](https://www.hackerrank.com/profile/rohith_rd2007)
 
 
 ## Connect With Me
