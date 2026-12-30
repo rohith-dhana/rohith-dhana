@@ -10,9 +10,9 @@ Currently focusing on AI-powered applications, software development and full-sta
 
 - 🎓 B.Tech CSE (AI & ML) student at SRMIST.
 - 💻 Working with Python, Java and C.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🤖 Exploring Artificial Intelligence & Machine Learning.
 - 🌐 Building full-stack applications.
-- 🛠️ Currently developing MAX, a personal desktop AI assistant.
+- 🛠️ Currently working on GizMatch
 - 🌱 Always learning through practical projects.
 
 ## Internship Experience
