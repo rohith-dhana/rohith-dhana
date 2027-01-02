@@ -59,8 +59,6 @@ A personal AI-powered Windows desktop assistant designed to make everyday comput
 
 **Tech:** Python, PySide6, Speech Recognition, openWakeWord, SQLite.
 
-**Status:** Actively developing.
-
 
 ### GizMatch
 
